@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Rapi Pizza Demo",
+  "short_name": "Rapi Pizza",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#09131f",
+  "theme_color": "#09131f",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
